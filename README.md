@@ -8,17 +8,6 @@
 
 
 
-## Star History
-
-<a href="https://www.star-history.com/?repos=IseeJ%2FLovePawsona%2CIseeJ%2FCosmosPersona&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=IseeJ/LovePawsona%2CIseeJ/CosmosPersona&type=date&theme=dark&legend=top-left&sealed_token=8W11_QLHNNW_qi_dsRGv1Q2vLBgCnQimu1b87Xchng4WyXokdLCzgz2CdhzUxF1VLz7vZSZQ4o4Iwudru9Dxw3HH0t-HTJCVK4TV3MrkTuhghfd8kCGPfS4hqIC4G7oDTO9xoMM3c9Q1fcq4qAAIiJMwYEmKEC_4S0KM58vzPdJgl-WLvJX8vDr5Xivj" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=IseeJ/LovePawsona%2CIseeJ/CosmosPersona&type=date&legend=top-left&sealed_token=8W11_QLHNNW_qi_dsRGv1Q2vLBgCnQimu1b87Xchng4WyXokdLCzgz2CdhzUxF1VLz7vZSZQ4o4Iwudru9Dxw3HH0t-HTJCVK4TV3MrkTuhghfd8kCGPfS4hqIC4G7oDTO9xoMM3c9Q1fcq4qAAIiJMwYEmKEC_4S0KM58vzPdJgl-WLvJX8vDr5Xivj" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=IseeJ/LovePawsona%2CIseeJ/CosmosPersona&type=date&legend=top-left&sealed_token=8W11_QLHNNW_qi_dsRGv1Q2vLBgCnQimu1b87Xchng4WyXokdLCzgz2CdhzUxF1VLz7vZSZQ4o4Iwudru9Dxw3HH0t-HTJCVK4TV3MrkTuhghfd8kCGPfS4hqIC4G7oDTO9xoMM3c9Q1fcq4qAAIiJMwYEmKEC_4S0KM58vzPdJgl-WLvJX8vDr5Xivj" />
- </picture>
-</a>
-
-
 <!--- [Cosmos Persona](https://iseej.github.io/CosmosPersona/)
 - [Love Pawsona](https://iseej.github.io/LovePawsona/)
 
