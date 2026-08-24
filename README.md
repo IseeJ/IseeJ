@@ -16,7 +16,6 @@
 
 
 <img src="https://github.com/IseeJ/LovePawsona/blob/308991fbb02d7805c0909d145a139db1edc29837/IMG/Heh/Untitled_Artwork1654.gif" width="100">
-Hi there!
 
 <!--
 **IseeJ/IseeJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
